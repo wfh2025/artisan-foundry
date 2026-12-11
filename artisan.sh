@@ -45,7 +45,7 @@ function dbg() {
         pids+=("$!")
         names+=("${name}")
         logs+=("${log}")
-        i=$(((i+1) % ${#proxies[@]}))
+        i=$(((i + 1) % ${#proxies[@]}))
     done
 
     for ((i = 0; i < total; i++)); do

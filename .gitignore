@@ -1,5 +1,8 @@
 .DS_Store
 
+# 运行时产物: 含 tbl_host.password 的 sqlite 库, 禁止入库
+lustre-env/run/
+
 aidlc/
 
 
